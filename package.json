@@ -32,7 +32,7 @@
     "@langchain/core": "1.5.7",
     "@langchain/textsplitters": "1.0.2",
     "drizzle-orm": "0.45.4",
-    "langchain": "1.6.14",
+    "langchain": "1.6.16",
     "next": "16.5.3",
     "next-auth": "5.0.0-beta.32",
     "pg": "8.23.1",
@@ -61,10 +61,10 @@
     "eslint-config-next": "16.5.3",
     "postcss": "8.5.35",
     "tailwindcss": "4.3.5",
-    "tsx": "4.23.16",
+    "tsx": "4.23.18",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "typescript-eslint": "^8.77.0",
-    "vite": "8.4.5",
+    "typescript-eslint": "^8.79.0",
+    "vite": "8.4.6",
     "vitest": "5.1.2"
   }
 }
